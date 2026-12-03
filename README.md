@@ -4,7 +4,7 @@ READE.me
 
 Loja com cadastro e login usando SQLite, Salt + Hash e Classes em Python.
 
-## Como correr | How to run
+## Como executar | How to run
 python3 main.py
 
 ## O que aprendi aqui
